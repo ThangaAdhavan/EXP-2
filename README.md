@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | THANGAADHAVAN S | **Reg. No.:** | 212225240168|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 03-11-2026 | **Batch / Section:** |26OD2248 |
 
 ---
 
@@ -56,7 +56,12 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+<img width="1280" height="813" alt="image" src="https://github.com/user-attachments/assets/142f5338-17ff-4955-9e5e-df78ab844906" />
+
+<br>
+
+<img width="1119" height="808" alt="image" src="https://github.com/user-attachments/assets/634f9a67-829e-429f-9d0e-635bacaf0a59" />
+
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -82,27 +87,27 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 | S. No. | Field current If (A) | Generated EMF Eg (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 | 115|0.16 |
+| 2 | 120|0.18 |
+| 3 | 126|0.20 |
+| 4 | 129|0.21 |
+| 5 | 133|0.23 |
+| 6 | 135|0.24 |
+| 7 | 138|0.28 |
+| 8 | 142|0.30 |
 
 ### B. Load test
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 | 3.2|208 |
+| 2 | 3.6|205 |
+| 3 | 5.5|200 |
+| 4 | 7|195 |
+| 5 | 8.1|189 |
+| 6 | 10.2|184 |
+| 7 | 11|179 |
+| 8 | 12.7|176 |
 
 ## FORMULA
 
@@ -114,13 +119,15 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+<img width="1280" height="764" alt="image" src="https://github.com/user-attachments/assets/d7c369d5-828b-4350-b0b4-7a342b73156b" />
+
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+<img width="1280" height="738" alt="image" src="https://github.com/user-attachments/assets/506b5548-294c-4f7b-9a6e-2dd8bcb902ac" />
+
 
 **Figure 5:** Load characteristics
 
